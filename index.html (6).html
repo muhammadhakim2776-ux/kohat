@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عظیم الشان محفلِ دستار بندی | دارالعلوم قاضی حسام الدین کوہاٹ</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Urdu Nastaliq, Arabic Naskh/Amiri, Luxury English Serif & Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@500;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        emeraldDeep: '#3E2723',
+                        emeraldRich: '#5D4037',
+                        goldAntique: '#D4AF37',
+                        goldDark: '#C9A227',
+                        creamSoft: '#FAF6F0',
+                        creamCard: '#F5EDE2',
+                    },
+                    fontFamily: {
+                        urdu: ['"Noto Nastaliq Urdu"', '"Noto Naskh Arabic"', 'serif'],
+                        arabic: ['"Amiri"', '"Noto Naskh Arabic"', 'serif'],
+                        serifEn: ['"Cinzel"', 'serif'],
+                        sansEn: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Smooth base transitions and luxury Islamic background pattern */
+        body {
+            background-color: #2D1B14;
+            background-image: 
+                radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.14) 0%, transparent 55%),
+                radial-gradient(circle at 10% 80%, rgba(93, 64, 55, 0.55) 0%, transparent 50%),
+                radial-gradient(circle at 90% 20%, rgba(212, 175, 55, 0.08) 0%, transparent 45%);
+            color: #FAF6F0;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Subtle geometric lattice overlay */
+        .islamic-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d4af37' fill-opacity='0.06'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        /* Gold foil gradient text */
+        .gold-text {
+            background: linear-gradient(135deg, #f3e2a9 0%, #d4af37 45%, #aa801c 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Ornamental card border */
+        .royal-border {
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), inset 0 0 0 1px rgba(212, 175, 55, 0.15);
+        }
+
+        /* Urdu typography line-height fix */
+        html[dir="rtl"] .urdu-lh {
+            line-height: 2.3 !important;
+        }
+        html[dir="rtl"] .urdu-title-lh {
+            line-height: 1.95 !important;
+        }
+
+        /* Falling gentle gold sparkle particles */
+        .sparkle-container {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+        .sparkle {
+            position: absolute;
+            top: -10px;
+            background: radial-gradient(circle, #f7e7b4 0%, #d4af37 60%, transparent 100%);
+            border-radius: 50%;
+            opacity: 0.65;
+            animation: fall linear infinite;
+        }
+        @keyframes fall {
+            0% { transform: translateY(-10vh) rotate(0deg) scale(0.8); opacity: 0; }
+            15% { opacity: 0.75; }
+            85% { opacity: 0.6; }
+            100% { transform: translateY(105vh) rotate(360deg) scale(1.1); opacity: 0; }
+        }
+
+        /* Gentle pulse for CTA */
+        @keyframes softGlow {
+            0%, 100% { box-shadow: 0 0 15px rgba(212, 175, 55, 0.25); }
+            50% { box-shadow: 0 0 28px rgba(212, 175, 55, 0.5); }
+        }
+        .glow-btn {
+            animation: softGlow 3s ease-in-out infinite;
+        }
+
+        /* Modal backdrop transition */
+        .modal-backdrop {
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+    </style>
+</head>
+<body class="islamic-pattern min-h-screen flex flex-col justify-between selection:bg-goldAntique selection:text-emeraldDeep">
+
+    <!-- Falling Gold Sparkle Container -->
+    <div id="sparkleContainer" class="sparkle-container" aria-hidden="true"></div>
+
+    <!-- Top Floating Action Bar: Language Toggle & Host Login -->
+    <header class="relative z-20 w-full max-w-2xl mx-auto px-4 pt-4 pb-2 flex items-center justify-between">
+        <!-- Host Login Button (Discrete & Luxury) -->
+        <button id="openHostBtn" type="button" class="flex items-center gap-2 px-3.5 py-2 rounded-full border border-goldAntique/40 bg-emeraldDeep/80 text-creamSoft/90 hover:text-goldAntique hover:border-goldAntique transition-all text-xs font-sansEn shadow-lg backdrop-blur-sm">
+            <i class="fa-solid fa-lock text-goldAntique text-[11px]"></i>
+            <span id="hostBtnText">میزبان لاگ ان</span>
+        </button>
+
+        <!-- Language Switcher ('اردو / EN') -->
+        <button id="langToggle" type="button" class="flex items-center gap-2 px-4 py-2 rounded-full border border-goldAntique/60 bg-gradient-to-r from-emeraldRich to-emeraldDeep text-goldAntique hover:from-goldAntique hover:to-goldDark hover:text-emeraldDeep transition-all text-xs font-bold shadow-lg">
+            <i class="fa-solid fa-globe"></i>
+            <span id="langToggleText">English</span>
+        </button>
+    </header>
+
+    <!-- Main Invitation Wrapper -->
+    <main class="relative z-10 w-full max-w-2xl mx-auto px-4 py-4 flex-1">
+        
+        /* Primary Luxury Card */
+        <div class="relative rounded-3xl bg-gradient-to-b from-emeraldDeep/95 via-[#2D1B14]/95 to-emeraldDeep/95 royal-border overflow-hidden">
+            
+            <!-- Inner Decorative Gold Frame -->
+            <div class="absolute inset-2.5 sm:inset-4 rounded-2xl border border-goldAntique/25 pointer-events-none"></div>
+
+            <!-- Corner Islamic Ornaments (Inline SVG) -->
+            <svg class="absolute top-3 right-3 w-12 h-12 text-goldAntique/50 pointer-events-none" viewBox="0 0 100 100" fill="currentColor">
+                <path d="M100 0 L100 35 C90 25 85 15 80 0 Z M100 0 L65 0 C75 10 85 15 100 20 Z M85 15 L60 15 C65 25 75 35 85 40 L85 15 Z" opacity="0.6"/>
+                <circle cx="78" cy="22" r="3"/>
+            </svg>
+            <svg class="absolute top-3 left-3 w-12 h-12 text-goldAntique/50 pointer-events-none -scale-x-100" viewBox="0 0 100 100" fill="currentColor">
+                <path d="M100 0 L100 35 C90 25 85 15 80 0 Z M100 0 L65 0 C75 10 85 15 100 20 Z M85 15 L60 15 C65 25 75 35 85 40 L85 15 Z" opacity="0.6"/>
+                <circle cx="78" cy="22" r="3"/>
+            </svg>
+
+            <div class="relative px-6 py-10 sm:px-10 sm:py-12 text-center space-y-6">
+
+                <!-- Bismillah & Salat-o-Salam Header -->
+                <div class="space-y-3">
+                    <p class="font-arabic text-2xl sm:text-3xl md:text-4xl gold-text tracking-wide leading-relaxed drop-shadow-md">
+                <!-- Bismillah Header -->
+                <div class="space-y-3">
+                    <p class="font-arabic text-2xl sm:text-3xl md:text-4xl gold-text tracking-wide leading-relaxed drop-shadow-md">
+                        بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+                    </p>
+                    <div class="flex items-center justify-center gap-3 pt-1">
+                        <span class="h-[1px] w-14 sm:w-20 bg-gradient-to-l from-goldAntique/70 to-transparent"></span>
+                        <i class="fa-solid fa-star-and-crescent text-goldAntique text-sm"></i>
+                        <span class="h-[1px] w-14 sm:w-20 bg-gradient-to-r from-goldAntique/70 to-transparent"></span>
+                    </div>
+                </div>
+
+                <!-- Hadith Card about the Quran -->
+                <div class="mx-auto max-w-lg rounded-2xl bg-emeraldRich/45 border border-goldAntique/45 px-5 py-4 shadow-lg space-y-2">
+                    <p class="font-arabic text-xl sm:text-2xl gold-text leading-relaxed drop-shadow-sm">
+                        خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ
+                    </p>
+                    <p class="font-arabic text-xs text-goldAntique/80">(صحيح البخاري)</p>
+                    <div class="flex items-center justify-center gap-2 py-0.5">
+                        <span class="h-[1px] w-8 bg-goldAntique/30"></span>
+                        <span class="w-1.5 h-1.5 rotate-45 bg-goldAntique/50"></span>
+                        <span class="h-[1px] w-8 bg-goldAntique/30"></span>
+                    </div>
+                    <p id="hadithTranslation" class="font-urdu text-sm sm:text-base text-creamSoft/95 urdu-lh">
+                        تم میں سے بہترین شخص وہ ہے جو قرآن سیکھے اور سکھائے۔ (صحیح البخاری)
+                    </p>
+                </div>
+
+                <!-- Personalized Guest Banner (Shown automatically when ?guest=Name is present) -->
+                <div id="guestBanner" class="hidden mx-auto max-w-md rounded-2xl bg-gradient-to-r from-goldAntique/15 via-goldAntique/25 to-goldAntique/15 border border-goldAntique/50 px-5 py-3.5 shadow-inner">
+                    <p id="guestBannerText" class="font-urdu text-lg sm:text-xl text-creamSoft urdu-lh"></p>
+                </div>
+
+                <!-- Madrasa Name -->
+                <div class="space-y-1.5 pt-2">
+                    <p id="labelMadrasa" class="font-urdu text-xs sm:text-sm text-goldAntique/90 uppercase tracking-widest"></p>
+                    <h2 id="madrasaName" class="font-urdu text-2xl sm:text-3xl font-bold text-creamSoft urdu-title-lh drop-shadow">
+                        دارالعلوم قاضی حسام الدین
+                    </h2>
+                    <p id="madrasaLocationSub" class="font-urdu text-sm sm:text-base text-goldAntique/90 urdu-lh">
+                        تیراہ بازار، کوہاٹ
+                    </p>
+                </div>
+
+                <!-- Decorative Arch Divider -->
+                <div class="flex items-center justify-center gap-2 py-1">
+                    <span class="h-[1px] w-10 bg-goldAntique/40"></span>
+                    <span class="w-2 h-2 rotate-45 border border-goldAntique bg-goldAntique/30"></span>
+                    <span class="h-[1px] w-10 bg-goldAntique/40"></span>
+                </div>
+
+                <!-- Main Event Title -->
+                <div class="space-y-3 py-2 px-2 rounded-2xl bg-emeraldRich/40 border border-goldAntique/20">
+                    <span id="inviteBadge" class="inline-block px-4 py-1 rounded-full bg-goldAntique/15 border border-goldAntique/40 text-goldAntique text-xs sm:text-sm font-urdu">
+                        پُرخلوص دعوتِ شرکت
+                    </span>
+                    <h1 id="eventTitle" class="font-urdu text-3xl sm:text-4xl md:text-[2.6rem] font-bold gold-text urdu-title-lh py-2 drop-shadow-lg">
+                        عظیم الشان محفلِ دستار بندی
+                    </h1>
+                    <p id="eventPoem" class="font-urdu text-sm sm:text-base text-creamSoft/90 max-w-lg mx-auto urdu-lh px-2">
+                        آپ تمام احباب، علماءِ کرام، مشائخ عظام اور معززینِ علاقہ کو اس بابرکت اور روحانی محفل میں شرکت کی پُرخلوص دعوت دی جاتی ہے۔
+                    </p>
+                </div>
+
+                <!-- Date & Day Highlight Card -->
+                <div class="rounded-2xl bg-creamSoft/95 text-emeraldDeep p-5 sm:p-6 shadow-xl border-2 border-goldAntique/70 max-w-md mx-auto">
+                    <div class="flex items-center justify-center gap-2 text-emeraldRich mb-1">
+                        <i class="fa-regular fa-calendar-check text-goldDark text-lg"></i>
+                        <span id="dateLabel" class="font-urdu text-xs sm:text-sm font-bold text-goldDark">بروز و تاریخ</span>
+                    </div>
+                    <p id="eventDateText" class="font-urdu text-2xl sm:text-3xl font-bold text-emeraldDeep urdu-title-lh">
+                        اتوار، 27 دسمبر 2026
+                    </p>
+                </div>
+
+                <!-- Live Countdown Timer -->
+                <div class="space-y-3 pt-2">
+                    <p id="countdownLabel" class="font-urdu text-sm text-goldAntique/95 urdu-lh">
+                        محفل شروع ہونے میں باقی وقت
+                    </p>
+                    <div id="countdownGrid" class="grid grid-cols-4 gap-2.5 sm:gap-3.5 max-w-md mx-auto" dir="ltr">
+                        <div class="rounded-2xl bg-emeraldRich/75 border border-goldAntique/40 py-3 px-1 shadow-md">
+                            <div id="cd-days" class="font-serifEn text-2xl sm:text-3xl font-bold text-goldAntique">00</div>
+                            <div id="lbl-days" class="text-[11px] sm:text-xs text-creamSoft/85 mt-1 font-urdu">دن</div>
+                        </div>
+                        <div class="rounded-2xl bg-emeraldRich/75 border border-goldAntique/40 py-3 px-1 shadow-md">
+                            <div id="cd-hours" class="font-serifEn text-2xl sm:text-3xl font-bold text-goldAntique">00</div>
+                            <div id="lbl-hours" class="text-[11px] sm:text-xs text-creamSoft/85 mt-1 font-urdu">گھنٹے</div>
+                        </div>
+                        <div class="rounded-2xl bg-emeraldRich/75 border border-goldAntique/40 py-3 px-1 shadow-md">
+                            <div id="cd-mins" class="font-serifEn text-2xl sm:text-3xl font-bold text-goldAntique">00</div>
+                            <div id="lbl-mins" class="text-[11px] sm:text-xs text-creamSoft/85 mt-1 font-urdu">منٹ</div>
+                        </div>
+                        <div class="rounded-2xl bg-emeraldRich/75 border border-goldAntique/40 py-3 px-1 shadow-md">
+                            <div id="cd-secs" class="font-serifEn text-2xl sm:text-3xl font-bold text-goldAntique">00</div>
+                            <div id="lbl-secs" class="text-[11px] sm:text-xs text-creamSoft/85 mt-1 font-urdu">سیکنڈ</div>
+                        </div>
+                    </div>
+                    <p id="countdownDoneMsg" class="hidden font-urdu text-lg text-goldAntique font-bold py-2"></p>
+                </div>
+
+                <!-- Venue & Google Maps Button -->
+                <div class="rounded-2xl bg-emeraldRich/55 border border-goldAntique/30 p-5 sm:p-6 max-w-md mx-auto space-y-4">
+                    <div class="flex flex-col items-center gap-1.5">
+                        <div class="w-10 h-10 rounded-full bg-goldAntique/20 border border-goldAntique/50 flex items-center justify-center text-goldAntique mb-1">
+                            <i class="fa-solid fa-location-dot text-lg"></i>
+                        </div>
+                        <p id="venueLabel" class="font-urdu text-xs sm:text-sm text-goldAntique/90">مقامِ محفل</p>
+                        <p id="venueText" class="font-urdu text-lg sm:text-xl font-bold text-creamSoft urdu-lh">
+                            دارالعلوم قاضی حسام الدین، تیراہ بازار، کوہاٹ
+                        </p>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Terah+Bazar,+Kohat" target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-2.5 w-full sm:w-auto px-6 py-3 rounded-xl bg-gradient-to-r from-goldAntique to-goldDark text-emeraldDeep font-bold text-sm hover:brightness-110 transition-all shadow-lg glow-btn">
+                        <i class="fa-solid fa-map-location-dot text-base"></i>
+                        <span id="mapsBtnText">گوگل میپ پر راستہ دیکھیں</span>
+                    </a>
+                </div>
+
+                <!-- Host / Dawat Dene Walay Section -->
+                <div class="pt-4 space-y-2 border-t border-goldAntique/25 max-w-md mx-auto">
+                    <p id="hostLabel" class="font-urdu text-sm text-goldAntique/90 urdu-lh">الداعی (دعوت دینے والے)</p>
+                    <p id="hostName" class="font-urdu text-2xl sm:text-3xl font-bold gold-text urdu-title-lh">
+                        قاضی محمد جنید صاحب
+                    </p>
+                    <p id="duaLine" class="font-urdu text-xs sm:text-sm text-creamSoft/75 urdu-lh pt-1">
+                        آپ کی تشریف آوری ہمارے لیے باعثِ سعادت و برکت ہوگی۔
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Brand Footer Section (KS Digital Dawat) -->
+    <footer class="relative z-10 w-full max-w-2xl mx-auto px-4 pt-6 pb-10">
+        <div class="rounded-2xl bg-[#24150F]/90 border border-goldAntique/35 p-6 text-center shadow-2xl space-y-3">
+            <div class="flex items-center justify-center gap-2">
+                <span class="h-[1px] w-8 bg-goldAntique/40"></span>
+                <span class="font-serifEn text-xs tracking-[0.25em] text-goldAntique uppercase">Designed By</span>
+                <span class="h-[1px] w-8 bg-goldAntique/40"></span>
+            </div>
+            
+            <h3 class="font-serifEn text-xl sm:text-2xl font-bold gold-text tracking-wide">
+                KS Digital Dawat
+            </h3>
+            
+            <p class="font-sansEn text-xs sm:text-sm text-creamSoft/85 italic">
+                "Har Dawat, Ab Digital Andaz Mein!"
+            </p>
+
+            <p id="footerPromoText" class="font-urdu text-sm sm:text-base text-creamSoft/90 max-w-lg mx-auto urdu-lh pt-1">
+                اپنی شادی، ولیمہ، نکاح، بارات، مہندی، برتھ ڈے، عقیقہ، ختمِ بخاری، دستار بندی، دینی محافل اور ہر قسم کی تقریب کے لیے رابطہ کریں۔
+            </p>
+
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-goldAntique/15 border border-goldAntique/50 text-goldAntique shadow-inner">
+                <i class="fa-solid fa-tag text-xs"></i>
+                <span id="footerDiscountNote" class="font-urdu text-xs sm:text-sm font-bold urdu-lh">
+                    نوٹ: مدارس اور دینی محافل کے لیے خصوصی ڈسکاؤنٹ!
+                </span>
+            </div>
+            
+            <p class="font-sansEn text-xs text-goldAntique/80 pt-1">
+                Founder & Developer: <span class="font-semibold text-creamSoft">Muhammad Hakim</span>
+            </p>
+
+            <div class="pt-2">
+                <a href="https://wa.me/923277655240?text=Assalam-o-Alaikum%20Hakim%20Bhai!%20Mujhe%20digital%20web%20invitation%20banwana%20hai." target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#25D366]/15 border border-[#25D366]/60 text-[#4ade80] hover:bg-[#25D366] hover:text-[#042f1a] transition-all text-xs sm:text-sm font-sansEn font-semibold shadow-md">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>Order Now: 0327-7655240</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Host Login & Guest Link Generator Modal -->
+    <div id="hostModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 modal-backdrop" dir="ltr">
+        <div class="relative w-full max-w-md rounded-3xl bg-gradient-to-b from-emeraldDeep to-[#2D1B14] border border-goldAntique/60 p-6 sm:p-7 shadow-2xl text-creamSoft">
+            
+            <!-- Close Button -->
+            <button id="closeHostModal" type="button" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-emeraldRich/80 border border-goldAntique/40 text-goldAntique hover:bg-goldAntique hover:text-emeraldDeep flex items-center justify-center transition-all">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <!-- Login View -->
+            <div id="hostLoginView" class="space-y-5">
+                <div class="text-center space-y-1">
+                    <div class="w-12 h-12 mx-auto rounded-full bg-goldAntique/15 border border-goldAntique/50 flex items-center justify-center text-goldAntique mb-2">
+                        <i class="fa-solid fa-shield-halved text-xl"></i>
+                    </div>
+                    <h3 class="font-serifEn text-xl font-bold gold-text">Host Panel Login</h3>
+                    <p class="font-sansEn text-xs text-creamSoft/75">Enter password to generate personalized guest links</p>
+                </div>
+
+                <form id="hostLoginForm" class="space-y-4">
+                    <div>
+                        <label for="hostPassword" class="block text-xs font-sansEn text-goldAntique/90 mb-1.5">Password</label>
+                        <input id="hostPassword" type="password" placeholder="Enter 4-digit password" autocomplete="off"
+                               class="w-full px-4 py-3 rounded-xl bg-emeraldRich/60 border border-goldAntique/40 text-creamSoft placeholder-creamSoft/40 focus:outline-none focus:border-goldAntique text-center tracking-widest text-lg">
+                    </div>
+                    <p id="loginError" class="hidden text-xs text-red-400 text-center font-sansEn">Incorrect password. Please try again.</p>
+                    <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-goldAntique to-goldDark text-emeraldDeep font-bold font-sansEn text-sm hover:brightness-110 transition-all shadow-lg">
+                        Unlock Host Panel
+                    </button>
+                </form>
+            </div>
+
+            <!-- Dashboard View (After Login) -->
+            <div id="hostDashboardView" class="hidden space-y-5">
+                <div class="text-center space-y-1">
+                    <h3 class="font-serifEn text-xl font-bold gold-text">Guest Link Generator</h3>
+                    <p class="font-sansEn text-xs text-creamSoft/75">Dar-ul-Uloom Qazi Hasam-ud-Deen, Kohat</p>
+                </div>
+
+                <div class="space-y-3">
+                    <div>
+                        <label for="guestNameInput" class="block text-xs font-sansEn text-goldAntique/90 mb-1.5">Guest Name (مہمان کا نام)</label>
+                        <input id="guestNameInput" type="text" placeholder="e.g. Maulana Tariq Sb"
+                               class="w-full px-4 py-3 rounded-xl bg-emeraldRich/60 border border-goldAntique/40 text-creamSoft placeholder-creamSoft/40 focus:outline-none focus:border-goldAntique text-sm">
+                    </div>
+
+                    <div id="generatedLinkBox" class="hidden space-y-3 pt-2">
+                        <div class="p-3 rounded-xl bg-black/30 border border-goldAntique/30">
+                            <p class="text-[11px] text-goldAntique/80 mb-1 font-sansEn">Personalized Link:</p>
+                            <p id="generatedUrlText" class="text-xs text-creamSoft/90 break-all font-mono select-all"></p>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-3">
+                            <button id="copyLinkBtn" type="button" class="flex items-center justify-center gap-2 py-2.5 rounded-xl bg-emeraldRich border border-goldAntique/50 text-goldAntique hover:bg-goldAntique hover:text-emeraldDeep transition-all text-xs font-bold font-sansEn">
+                                <i class="fa-regular fa-copy"></i>
+                                <span id="copyBtnText">Copy Link</span>
+                            </button>
+                            <a id="whatsappShareBtn" href="#" target="_blank" rel="noopener noreferrer"
+                               class="flex items-center justify-center gap-2 py-2.5 rounded-xl bg-[#25D366] text-[#042f1a] hover:brightness-110 transition-all text-xs font-bold font-sansEn">
+                                <i class="fa-brands fa-whatsapp text-sm"></i>
+                                <span>Share WhatsApp</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <button id="generateBtn" type="button" class="w-full py-3 rounded-xl bg-gradient-to-r from-goldAntique to-goldDark text-emeraldDeep font-bold font-sansEn text-sm hover:brightness-110 transition-all shadow-lg">
+                        Generate Personalized Link
+                    </button>
+                </div>
+
+                <div class="pt-3 border-t border-goldAntique/20 flex justify-between items-center">
+                    <span class="text-[11px] text-creamSoft/60 font-sansEn">Logged in as Host</span>
+                    <button id="logoutBtn" type="button" class="text-xs text-red-300 hover:text-red-200 font-sansEn font-semibold flex items-center gap-1.5">
+                        <i class="fa-solid fa-right-from-bracket"></i> Logout
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            'use strict';
+
+            // --- 1. Bilingual Content Dictionary (Urdu Default / English) ---
+            const content = {
+                ur: {
+                    dir: 'rtl',
+                    lang: 'ur',
+                    toggleText: 'English',
+                    hostBtnText: 'میزبان لاگ ان',
+                    labelMadrasa: 'منجانب',
+                    madrasaName: 'دارالعلوم قاضی حسام الدین',
+                    madrasaLocationSub: 'تیراہ بازار، کوہاٹ',
+                    inviteBadge: 'پُرخلوص دعوتِ شرکت',
+                    eventTitle: 'عظیم الشان محفلِ دستار بندی',
+                    eventPoem: 'آپ تمام احباب، علماءِ کرام، مشائخ عظام اور معززینِ علاقہ کو اس بابرکت اور روحانی محفل میں شرکت کی پُرخلوص دعوت دی جاتی ہے۔',
+                    dateLabel: 'بروز و تاریخ',
+                    eventDateText: 'اتوار، 27 دسمبر 2026',
+                    countdownLabel: 'محفل شروع ہونے میں باقی وقت',
+                    days: 'دن',
+                    hours: 'گھنٹے',
+                    mins: 'منٹ',
+                    secs: 'سیکنڈ',
+                    countdownDone: 'الحمدللہ! محفلِ دستار بندی شروع ہو چکی ہے۔',
+                    venueLabel: 'مقامِ محفل',
+                    venueText: 'دارالعلوم قاضی حسام الدین، تیراہ بازار، کوہاٹ',
+                    mapsBtnText: 'گوگل میپ پر راستہ دیکھیں',
+                    hostLabel: 'الداعی (دعوت دینے والے)',
+                    hostName: 'قاضی محمد جنید صاحب',
+                    duaLine: 'آپ کی تشریف آوری ہمارے لیے باعثِ سعادت و برکت ہوگی۔',
+                    hadithTranslation: 'تم میں سے بہترین شخص وہ ہے جو قرآن سیکھے اور سکھائے۔ (صحیح البخاری)',
+                    footerPromoText: 'اپنی شادی، ولیمہ، نکاح، بارات، مہندی، برتھ ڈے، عقیقہ، ختمِ بخاری، دستار بندی، دینی محافل اور ہر قسم کی تقریب کے لیے رابطہ کریں۔',
+                    footerDiscountNote: 'نوٹ: مدارس اور دینی محافل کے لیے خصوصی ڈسکاؤنٹ!',
+                    guestWelcome: (name) => `محترم ${name} صاحب، آپ کو دلی خوش آمدید!`
+                },
+                en: {
+                    dir: 'ltr',
+                    lang: 'en',
+                    toggleText: 'اردو',
+                    hostBtnText: 'Host Login',
+                    labelMadrasa: 'Organized By',
+                    madrasaName: 'Dar-ul-Uloom Qazi Hasam-ud-Deen',
+                    madrasaLocationSub: 'Terah Bazar, Kohat',
+                    inviteBadge: 'Cordial Invitation',
+                    eventTitle: 'Azeem-ush-Shan Mehfil-e-Dastar Bandi',
+                    eventPoem: 'With immense honor and joy, we cordially invite all esteemed scholars, elders, relatives, and friends to grace this blessed and spiritual gathering.',
+                    dateLabel: 'Day & Date',
+                    eventDateText: 'Sunday, 27 December 2026',
+                    countdownLabel: 'Time Remaining Until the Gathering',
+                    days: 'Days',
+                    hours: 'Hours',
+                    mins: 'Mins',
+                    secs: 'Secs',
+                    countdownDone: 'Alhamdulillah! The Mehfil-e-Dastar Bandi has begun.',
+                    venueLabel: 'Venue',
+                    venueText: 'Dar-ul-Uloom Qazi Hasam-ud-Deen, Terah Bazar, Kohat',
+                    mapsBtnText: 'Open in Google Maps',
+                    hostLabel: 'Hosted By',
+                    hostName: 'Qazi Muhammad Junaid Sb',
+                    duaLine: 'Your gracious presence will be a source of honor and blessings for us.',
+                    hadithTranslation: 'The best among you are those who learn the Quran and teach it. (Sahih al-Bukhari)',
+                    footerPromoText: 'Contact us for digital invitations for Weddings, Walima, Nikah, Barat, Mehndi, Birthdays, Aqeeqa, Khatm-e-Bukhari, Dastar Bandi, Religious Gatherings, and all kinds of events.',
+                    footerDiscountNote: 'Note: Special discount for Madrasas and religious gatherings!',
+                    guestWelcome: (name) => `Respected ${name}, you are warmly welcomed!`
+                }
+            };
+
+            let currentLang = 'ur';
+
+            // Read ?guest=Name from URL
+            const urlParams = new URLSearchParams(window.location.search);
+            const guestName = urlParams.get('guest')?.trim() || '';
+
+            // --- 2. Apply Language Function ---
+            function applyLanguage(lang) {
+                currentLang = lang;
+                const t = content[lang];
+                document.documentElement.setAttribute('lang', t.lang);
+                document.documentElement.setAttribute('dir', t.dir);
+
+                document.getElementById('langToggleText').textContent = t.toggleText;
+                document.getElementById('hostBtnText').textContent = t.hostBtnText;
+                document.getElementById('labelMadrasa').textContent = t.labelMadrasa;
+                document.getElementById('madrasaName').textContent = t.madrasaName;
+                document.getElementById('madrasaLocationSub').textContent = t.madrasaLocationSub;
+                document.getElementById('inviteBadge').textContent = t.inviteBadge;
+                document.getElementById('eventTitle').textContent = t.eventTitle;
+                document.getElementById('eventPoem').textContent = t.eventPoem;
+                document.getElementById('dateLabel').textContent = t.dateLabel;
+                document.getElementById('eventDateText').textContent = t.eventDateText;
+                document.getElementById('countdownLabel').textContent = t.countdownLabel;
+                document.getElementById('lbl-days').textContent = t.days;
+                document.getElementById('lbl-hours').textContent = t.hours;
+                document.getElementById('lbl-mins').textContent = t.mins;
+                document.getElementById('lbl-secs').textContent = t.secs;
+                document.getElementById('venueLabel').textContent = t.venueLabel;
+                document.getElementById('venueText').textContent = t.venueText;
+                document.getElementById('mapsBtnText').textContent = t.mapsBtnText;
+                document.getElementById('hostLabel').textContent = t.hostLabel;
+                document.getElementById('hostName').textContent = t.hostName;
+                document.getElementById('duaLine').textContent = t.duaLine;
+                document.getElementById('hadithTranslation').textContent = t.hadithTranslation;
+                document.getElementById('footerPromoText').textContent = t.footerPromoText;
+                document.getElementById('footerDiscountNote').textContent = t.footerDiscountNote;
+
+                // Toggle font families for English elegance
+                const isEn = lang === 'en';
+                const headingEls = ['madrasaName', 'eventTitle', 'eventDateText', 'hostName'];
+                headingEls.forEach(id => {
+                    const el = document.getElementById(id);
+                    if (isEn) {
+                        el.classList.remove('font-urdu', 'urdu-title-lh', 'urdu-lh');
+                        el.classList.add('font-serifEn');
+                    } else {
+                        el.classList.remove('font-serifEn');
+                        el.classList.add('font-urdu', 'urdu-title-lh');
+                    }
+                });
+
+                const bodyEls = ['eventPoem', 'venueText', 'duaLine', 'countdownLabel', 'labelMadrasa', 'dateLabel', 'venueLabel', 'hostLabel', 'madrasaLocationSub', 'hadithTranslation', 'footerPromoText', 'footerDiscountNote'];
+                bodyEls.forEach(id => {
+                    const el = document.getElementById(id);
+                    if (isEn) {
+                        el.classList.remove('font-urdu', 'urdu-lh');
+                        el.classList.add('font-sansEn');
+                    } else {
+                        el.classList.remove('font-sansEn');
+                        el.classList.add('font-urdu', 'urdu-lh');
+                    }
+                });
+
+                // Update personalized guest banner
+                if (guestName) {
+                    const banner = document.getElementById('guestBanner');
+                    const bannerText = document.getElementById('guestBannerText');
+                    banner.classList.remove('hidden');
+                    bannerText.textContent = t.guestWelcome(guestName);
+                    if (isEn) {
+                        bannerText.classList.remove('font-urdu', 'urdu-lh');
+                        bannerText.classList.add('font-sansEn', 'font-semibold');
+                    } else {
+                        bannerText.classList.remove('font-sansEn', 'font-semibold');
+                        bannerText.classList.add('font-urdu', 'urdu-lh');
+                    }
+                }
+            }
+
+            document.getElementById('langToggle').addEventListener('click', () => {
+                applyLanguage(currentLang === 'ur' ? 'en' : 'ur');
+            });
+
+            // Initialize Urdu as default
+            applyLanguage('ur');
+
+            // --- 3. Live Countdown Timer (Target: 2026-12-27T09:00:00+05:00 PKT) ---
+            const targetTime = new Date('2026-12-27T09:00:00+05:00').getTime();
+
+            function updateCountdown() {
+                const now = Date.now();
+                const diff = targetTime - now;
+
+                if (diff <= 0) {
+                    document.getElementById('countdownGrid').classList.add('hidden');
+                    const doneMsg = document.getElementById('countdownDoneMsg');
+                    doneMsg.textContent = content[currentLang].countdownDone;
+                    doneMsg.classList.remove('hidden');
+                    return;
+                }
+
+                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+                const mins = Math.floor((diff / (1000 * 60)) % 60);
+                const secs = Math.floor((diff / 1000) % 60);
+
+                document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+                document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+                document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+                document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+            }
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+
+            // --- 4. Falling Gold Sparkles ---
+            function createSparkles() {
+                const container = document.getElementById('sparkleContainer');
+                const count = 20;
+                for (let i = 0; i < count; i++) {
+                    const el = document.createElement('span');
+                    el.className = 'sparkle';
+                    const size = Math.random() * 5 + 2.5;
+                    el.style.width = `${size}px`;
+                    el.style.height = `${size}px`;
+                    el.style.left = `${Math.random() * 100}%`;
+                    el.style.animationDuration = `${Math.random() * 10 + 10}s`;
+                    el.style.animationDelay = `${Math.random() * 10}s`;
+                    container.appendChild(el);
+                }
+            }
+            createSparkles();
+
+            // --- 5. Host Panel Logic (Password: 4545) ---
+            const hostModal = document.getElementById('hostModal');
+            const openHostBtn = document.getElementById('openHostBtn');
+            const closeHostModal = document.getElementById('closeHostModal');
+            const hostLoginForm = document.getElementById('hostLoginForm');
+            const hostPassword = document.getElementById('hostPassword');
+            const loginError = document.getElementById('loginError');
+            const hostLoginView = document.getElementById('hostLoginView');
+            const hostDashboardView = document.getElementById('hostDashboardView');
+            const generateBtn = document.getElementById('generateBtn');
+            const guestNameInput = document.getElementById('guestNameInput');
+            const generatedLinkBox = document.getElementById('generatedLinkBox');
+            const generatedUrlText = document.getElementById('generatedUrlText');
+            const copyLinkBtn = document.getElementById('copyLinkBtn');
+            const copyBtnText = document.getElementById('copyBtnText');
+            const whatsappShareBtn = document.getElementById('whatsappShareBtn');
+            const logoutBtn = document.getElementById('logoutBtn');
+
+            let isAuthenticated = false;
+
+            openHostBtn.addEventListener('click', () => {
+                hostModal.classList.remove('hidden');
+                if (isAuthenticated) {
+                    hostLoginView.classList.add('hidden');
+                    hostDashboardView.classList.remove('hidden');
+                } else {
+                    hostLoginView.classList.remove('hidden');
+                    hostDashboardView.classList.add('hidden');
+                    hostPassword.value = '';
+                    loginError.classList.add('hidden');
+                }
+            });
+
+            closeHostModal.addEventListener('click', () => {
+                hostModal.classList.add('hidden');
+            });
+
+            hostModal.addEventListener('click', (e) => {
+                if (e.target === hostModal) hostModal.classList.add('hidden');
+            });
+
+            hostLoginForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                if (hostPassword.value.trim() === '4545') {
+                    isAuthenticated = true;
+                    loginError.classList.add('hidden');
+                    hostLoginView.classList.add('hidden');
+                    hostDashboardView.classList.remove('hidden');
+                } else {
+                    loginError.classList.remove('hidden');
+                }
+            });
+
+            generateBtn.addEventListener('click', () => {
+                const name = guestNameInput.value.trim();
+                const baseUrl = window.location.origin + window.location.pathname;
+                const finalUrl = name ? `${baseUrl}?guest=${encodeURIComponent(name)}` : baseUrl;
+
+                generatedUrlText.textContent = finalUrl;
+                generatedLinkBox.classList.remove('hidden');
+
+                const waMessage = name
+                    ? `السلام علیکم ورحمۃ اللہ وبرکاتہ!\nمحترم *${name}* صاحب،\n\nآپ کو *دارالعلوم قاضی حسام الدین (تیراہ بازار، کوہاٹ)* میں منعقد ہونے والی *عظیم الشان محفلِ دستار بندی* میں شرکت کی پُرخلوص دعوت دی جاتی ہے۔\n\n📅 *بروز و تاریخ:* اتوار، 27 دسمبر 2026\n👤 *الداعی:* قاضی محمد جنید صاحب\n\nاپنا خصوصی دعوت نامہ یہاں دیکھیں:\n${finalUrl}`
+                    : `السلام علیکم ورحمۃ اللہ وبرکاتہ!\n\nآپ کو *دارالعلوم قاضی حسام الدین (تیراہ بازار، کوہاٹ)* میں منعقد ہونے والی *عظیم الشان محفلِ دستار بندی* میں شرکت کی پُرخلوص دعوت دی جاتی ہے۔\n\n📅 *بروز و تاریخ:* اتوار، 27 دسمبر 2026\n👤 *الداعی:* قاضی محمد جنید صاحب\n\nدعوت نامہ یہاں دیکھیں:\n${finalUrl}`;
+
+                whatsappShareBtn.href = `https://wa.me/?text=${encodeURIComponent(waMessage)}`;
+                copyBtnText.textContent = 'Copy Link';
+            });
+
+            // Safe clipboard copy compatible with iFrames
+            copyLinkBtn.addEventListener('click', () => {
+                const textToCopy = generatedUrlText.textContent;
+                const tempInput = document.createElement('textarea');
+                tempInput.value = textToCopy;
+                tempInput.style.position = 'fixed';
+                tempInput.style.opacity = '0';
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                try {
+                    document.execCommand('copy');
+                    copyBtnText.textContent = 'Copied!';
+                    setTimeout(() => { copyBtnText.textContent = 'Copy Link'; }, 2000);
+                } catch (err) {
+                    copyBtnText.textContent = 'Select & Copy';
+                }
+                document.body.removeChild(tempInput);
+            });
+
+            logoutBtn.addEventListener('click', () => {
+                isAuthenticated = false;
+                guestNameInput.value = '';
+                generatedLinkBox.classList.add('hidden');
+                hostDashboardView.classList.add('hidden');
+                hostLoginView.classList.remove('hidden');
+                hostPassword.value = '';
+            });
+        })();
+    </script>
+</body>
+</html>
